@@ -1,0 +1,7 @@
+﻿id,lead_id,name,email,phone,interest,lead_status,created_date,last_contact_date,replied,followup_step,followup_message,need_sales_call
+19,1,Mina,mina@example.com,2055510001,Automation Bot,Hot,2026-05-10 00:00:00,2026-05-10 00:00:00,no,Day 7 - Sales Call Required,"Hi Mina, our sales team will follow up with you regarding Automation Bot.",1
+22,4,Sarah,sarah@example.com,2055510004,API Integration,Hot,2026-05-08 00:00:00,2026-05-08 00:00:00,no,Day 7 - Sales Call Required,"Hi Sarah, our sales team will follow up with you regarding API Integration.",1
+24,6,Ken,ken@example.com,2055510006,Automation Bot,Cold,2026-05-09 00:00:00,2026-05-09 00:00:00,no,Day 7 - Sales Call Required,"Hi Ken, our sales team will follow up with you regarding Automation Bot.",1
+20,2,Anan,anan@example.com,2055510002,Website,Warm,2026-05-12 00:00:00,2026-05-12 00:00:00,no,No Follow-up Today,,0
+23,5,Noy,noy@example.com,2055510005,Web Scraping,Warm,2026-05-15 00:00:00,2026-05-15 00:00:00,yes,Stopped - Customer Replied,,0
+21,3,David,david@example.com,2055510003,Excel Report,Cold,2026-05-14 00:00:00,2026-05-14 00:00:00,no,No Follow-up Today,,0
